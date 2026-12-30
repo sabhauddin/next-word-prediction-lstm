@@ -11,8 +11,7 @@ venv/
 # Python cache
 __pycache__/
 
-# Local dataset
-data/*.txt
+
 
 # Generated model artifacts
 artifacts/*.keras
