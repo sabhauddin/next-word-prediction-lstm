@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+.venv/
+
+# VS Code configuration
+.vscode/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# Local dataset
+data/*.txt
+
+# Generated model artifacts
+artifacts/*.keras
+artifacts/*.h5
+artifacts/*.pkl
+artifacts/*.json
+
+# Environment variables
+.env
